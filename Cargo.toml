@@ -1,6 +1,6 @@
 [package]
 name = "ply-agent"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Ply agent: runs one assigned block of LLM layers for requests orchestrated by Ply Orchestrate"
 license = "MIT"
